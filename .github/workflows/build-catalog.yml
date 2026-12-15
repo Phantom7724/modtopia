@@ -1,0 +1,36 @@
+
+name: Build Modtopia Catalog
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install tools
+        run: |
+          choco install llvm ninja -y
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Configure
+        run: cmake -B build -G Ninja
+
+      - name: Build catalog packages
+        run: cmake --build build --target catalog_packages
+
+      - name: Upload compiled mods
+        uses: actions/upload-artifact@v4
+        with:
+          name: Modtopia-Catalog-Windows
+          path: |
+            build/catalog-packages/
+            build/catalog-mods/
