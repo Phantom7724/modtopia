@@ -2,6 +2,7 @@
 # (mod.toml, bin/<platform>/mod.*, assets/, patches/), so a host can load them straight from there. `cmake --build . --target catalog_packages`
 # packs each into <build>/catalog-packages/<id>-<version>.pkmod for this platform (pack the platforms' stages together with mdk/tools/pack.py).
 set(MODTOPIA_CATALOG)
+set(MODTOPIA_CATALOG_TARGETS)
 function(modtopia_catalog folder)
   set(src ${CMAKE_CURRENT_SOURCE_DIR}/${folder})
   set(stage ${CMAKE_BINARY_DIR}/catalog-mods/${folder})
@@ -28,6 +29,7 @@ function(modtopia_catalog folder)
     if(NOT WIN32)
       target_link_libraries(${t} PRIVATE m pthread)
     endif()
+    set(MODTOPIA_CATALOG_TARGETS ${MODTOPIA_CATALOG_TARGETS} ${t} PARENT_SCOPE)
   endif()
   set(MODTOPIA_CATALOG ${MODTOPIA_CATALOG} ${folder} PARENT_SCOPE)
 endfunction()
@@ -61,4 +63,5 @@ foreach(folder ${MODTOPIA_CATALOG})
   list(APPEND pack_cmds COMMAND $<TARGET_FILE:modtopia> pack ${CMAKE_BINARY_DIR}/catalog-mods/${folder} ${CMAKE_BINARY_DIR}/catalog-packages/${folder}.pkmod)
 endforeach()
 add_custom_target(catalog_packages COMMAND ${CMAKE_COMMAND} -E make_directory ${CMAKE_BINARY_DIR}/catalog-packages ${pack_cmds}
+                  DEPENDS modtopia ${MODTOPIA_CATALOG_TARGETS}
                   COMMENT "packing the catalog's mods into catalog-packages/")
