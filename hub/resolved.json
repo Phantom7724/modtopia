@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "generated": "2026-12-14T01:56:44Z",
+  "generated": "2026-12-15T21:47:11Z",
   "mods": [
     {
       "repo": "cycalo/Pokopia-Editor",
       "key": "cycalo__Pokopia-Editor__recompia_play_as_pokemon",
       "id": "play_as_pokemon",
       "name": "Play as Pokemon",
-      "version": "1.9.4",
+      "version": "1.9.8",
       "description": "Play as any Pokémon: fly, swim, emote, use its ability. ZL + L3 or F4: transform and back. ZL + R3 or F3: Pokémon list. D-pad Down: emotes.",
       "authors": [
         "cycalo"
@@ -29,16 +29,16 @@
       ],
       "network": [],
       "conflicts": [],
-      "tag": "v1.12.0",
-      "published": "2026-12-14T00:13:18Z",
+      "tag": "v1.13.1",
+      "published": "2026-12-15T15:35:14Z",
       "download": {
-        "url": "https://github.com/cycalo/Pokopia-Editor/releases/download/v1.12.0/recompia_play_as_pokemon-1.9.4.pkmod",
-        "file": "recompia_play_as_pokemon-1.9.4.pkmod",
-        "size": 239927,
-        "sha256": "d75af9fc1753e3867e108f92ffeb4983ddb4c7239582d65b5d279c1f1a7f5897"
+        "url": "https://github.com/cycalo/Pokopia-Editor/releases/download/v1.13.1/recompia_play_as_pokemon-1.9.8.pkmod",
+        "file": "recompia_play_as_pokemon-1.9.8.pkmod",
+        "size": 242010,
+        "sha256": "dcb0e551fdcafbb4edcabfd22cc7787ad40f7d245897a85a7745e4175d385474"
       },
       "source": "https://github.com/cycalo/Pokopia-Editor",
-      "page": "https://github.com/cycalo/Pokopia-Editor/releases/tag/v1.12.0",
+      "page": "https://github.com/cycalo/Pokopia-Editor/releases/tag/v1.13.1",
       "warnings": [
         "native_code",
         "replaces_functions"
@@ -72,16 +72,16 @@
       ],
       "network": [],
       "conflicts": [],
-      "tag": "v1.12.0",
-      "published": "2026-12-14T00:13:18Z",
+      "tag": "v1.13.1",
+      "published": "2026-12-15T15:35:14Z",
       "download": {
-        "url": "https://github.com/cycalo/Pokopia-Editor/releases/download/v1.12.0/recompia_unlimited_crafting_storage_range-1.2.0.pkmod",
+        "url": "https://github.com/cycalo/Pokopia-Editor/releases/download/v1.13.1/recompia_unlimited_crafting_storage_range-1.2.0.pkmod",
         "file": "recompia_unlimited_crafting_storage_range-1.2.0.pkmod",
         "size": 120078,
         "sha256": "6ff0e954e0bfee8946f286a4739fb3cf3a6d4505dd7f482f419afa76c8e18576"
       },
       "source": "https://github.com/cycalo/Pokopia-Editor",
-      "page": "https://github.com/cycalo/Pokopia-Editor/releases/tag/v1.12.0",
+      "page": "https://github.com/cycalo/Pokopia-Editor/releases/tag/v1.13.1",
       "warnings": [
         "native_code",
         "replaces_functions"
@@ -1161,8 +1161,7 @@
       "page": "https://github.com/tenn6871/poch/releases/tag/v1.0.1",
       "warnings": [
         "native_code",
-        "replaces_functions",
-        "new_repo"
+        "replaces_functions"
       ],
       "status": "ok"
     }
