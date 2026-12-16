@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated": "2026-12-15T21:47:11Z",
+  "generated": "2026-12-16T09:52:29Z",
   "mods": [
     {
       "repo": "cycalo/Pokopia-Editor",
@@ -954,12 +954,13 @@
       "key": "imhlq__pokopia-block-lens",
       "id": "block_lens",
       "name": "JADE for Pokopia",
-      "version": "1.2.2",
+      "version": "1.3.0",
       "description": "Shows information about what you are looking at.",
       "authors": [],
       "license": "MIT",
       "game": [
-        "2.0.1"
+        "2.0.1",
+        "3.0.0"
       ],
       "needs": ">=0.7.0 <1.0.0",
       "scope": "client",
@@ -974,16 +975,16 @@
       ],
       "network": [],
       "conflicts": [],
-      "tag": "v1.2.2",
-      "published": "2026-11-21T03:12:34Z",
+      "tag": "v1.3.0",
+      "published": "2026-12-16T07:33:51Z",
       "download": {
-        "url": "https://github.com/imhlq/pokopia-block-lens/releases/download/v1.2.2/block_lens-1.2.2.pkmod",
-        "file": "block_lens-1.2.2.pkmod",
-        "size": 54715,
-        "sha256": "49b35cab461d423dd0e554e3bbd2a1019241c8313b01192ac759800570fcc8ee"
+        "url": "https://github.com/imhlq/pokopia-block-lens/releases/download/v1.3.0/block_lens-1.3.0.pkmod",
+        "file": "block_lens-1.3.0.pkmod",
+        "size": 85360,
+        "sha256": "af3dbc7f0dc3f031a5abeb3171974bc8a81f626e4a6af88f2add25c6af93e3a5"
       },
       "source": "https://github.com/imhlq/pokopia-block-lens",
-      "page": "https://github.com/imhlq/pokopia-block-lens/releases/tag/v1.2.2",
+      "page": "https://github.com/imhlq/pokopia-block-lens/releases/tag/v1.3.0",
       "warnings": [
         "native_code",
         "new_repo"
@@ -995,14 +996,15 @@
       "key": "imhlq__pokopia-pace",
       "id": "builder_boost",
       "name": "Pokopia Pace · 生活加速",
-      "version": "1.6.4",
+      "version": "1.7.0",
       "description": "Movement, crafting, collection, gameplay waits, cooked-food power-ups and Magnet Rise settings.",
       "authors": [
         "Pokopia Pace contributors"
       ],
       "license": "MIT",
       "game": [
-        "2.0.1"
+        "2.0.1",
+        "3.0.0"
       ],
       "needs": ">=0.7.0 <1.0.0",
       "scope": "all",
@@ -1017,16 +1019,16 @@
       ],
       "network": [],
       "conflicts": [],
-      "tag": "v1.6.4",
-      "published": "2026-11-19T02:58:30Z",
+      "tag": "v1.7.0",
+      "published": "2026-12-16T07:43:15Z",
       "download": {
-        "url": "https://github.com/imhlq/pokopia-pace/releases/download/v1.6.4/builder_boost-1.6.4.pkmod",
-        "file": "builder_boost-1.6.4.pkmod",
-        "size": 124088,
-        "sha256": "d81f6bd12f06ee947e49914ab14bf2a37a09a01f44d50201970462fe6a451014"
+        "url": "https://github.com/imhlq/pokopia-pace/releases/download/v1.7.0/builder_boost-1.7.0.pkmod",
+        "file": "builder_boost-1.7.0.pkmod",
+        "size": 124622,
+        "sha256": "617d155fe44685faba349e751b555f65074337072859f55e9c61b7138d74791a"
       },
       "source": "https://github.com/imhlq/pokopia-pace",
-      "page": "https://github.com/imhlq/pokopia-pace/releases/tag/v1.6.4",
+      "page": "https://github.com/imhlq/pokopia-pace/releases/tag/v1.7.0",
       "warnings": [
         "native_code",
         "replaces_functions",
