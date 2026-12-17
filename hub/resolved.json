@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated": "2026-12-16T09:52:29Z",
+  "generated": "2026-12-17T15:51:34Z",
   "mods": [
     {
       "repo": "cycalo/Pokopia-Editor",
@@ -1085,7 +1085,7 @@
       "key": "omarbenjdida97__bigger_portal_pod",
       "id": "bigger_portal_pod",
       "name": "Bigger Portal Pod",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "description": "Expands the Portal Pod storage capacity from 80 up to 400 slots (20 pages).",
       "authors": [
         "Masoreshi"
@@ -1107,16 +1107,16 @@
       ],
       "network": [],
       "conflicts": [],
-      "tag": "v2.0.0",
-      "published": "2026-12-13T06:27:39Z",
+      "tag": "v2.0.1",
+      "published": "2026-12-17T10:25:06Z",
       "download": {
-        "url": "https://github.com/omarbenjdida97/bigger_portal_pod/releases/download/v2.0.0/bigger_portal_pod-2.0.0.pkmod",
-        "file": "bigger_portal_pod-2.0.0.pkmod",
-        "size": 17884,
-        "sha256": "f45facfe6a9ce0c33b320cdce98d95427810c81785c3bb30a61d81764ad28c02"
+        "url": "https://github.com/omarbenjdida97/bigger_portal_pod/releases/download/v2.0.1/bigger_portal_pod-2.0.1.pkmod",
+        "file": "bigger_portal_pod-2.0.1.pkmod",
+        "size": 20172,
+        "sha256": "c693a30d61823b2afdfa15484a6c0f37cb00487a2e11a1ae08dc24a1f3518e5a"
       },
       "source": "https://github.com/omarbenjdida97/bigger_portal_pod",
-      "page": "https://github.com/omarbenjdida97/bigger_portal_pod/releases/tag/v2.0.0",
+      "page": "https://github.com/omarbenjdida97/bigger_portal_pod/releases/tag/v2.0.1",
       "warnings": [
         "native_code",
         "replaces_functions",
