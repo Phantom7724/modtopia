@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated": "2026-12-17T15:51:34Z",
+  "generated": "2026-12-18T00:42:27Z",
   "mods": [
     {
       "repo": "cycalo/Pokopia-Editor",
@@ -29,16 +29,16 @@
       ],
       "network": [],
       "conflicts": [],
-      "tag": "v1.13.1",
-      "published": "2026-12-15T15:35:14Z",
+      "tag": "v1.14.0",
+      "published": "2026-12-17T22:05:24Z",
       "download": {
-        "url": "https://github.com/cycalo/Pokopia-Editor/releases/download/v1.13.1/recompia_play_as_pokemon-1.9.8.pkmod",
+        "url": "https://github.com/cycalo/Pokopia-Editor/releases/download/v1.14.0/recompia_play_as_pokemon-1.9.8.pkmod",
         "file": "recompia_play_as_pokemon-1.9.8.pkmod",
         "size": 242010,
         "sha256": "dcb0e551fdcafbb4edcabfd22cc7787ad40f7d245897a85a7745e4175d385474"
       },
       "source": "https://github.com/cycalo/Pokopia-Editor",
-      "page": "https://github.com/cycalo/Pokopia-Editor/releases/tag/v1.13.1",
+      "page": "https://github.com/cycalo/Pokopia-Editor/releases/tag/v1.14.0",
       "warnings": [
         "native_code",
         "replaces_functions"
@@ -72,16 +72,16 @@
       ],
       "network": [],
       "conflicts": [],
-      "tag": "v1.13.1",
-      "published": "2026-12-15T15:35:14Z",
+      "tag": "v1.14.0",
+      "published": "2026-12-17T22:05:24Z",
       "download": {
-        "url": "https://github.com/cycalo/Pokopia-Editor/releases/download/v1.13.1/recompia_unlimited_crafting_storage_range-1.2.0.pkmod",
+        "url": "https://github.com/cycalo/Pokopia-Editor/releases/download/v1.14.0/recompia_unlimited_crafting_storage_range-1.2.0.pkmod",
         "file": "recompia_unlimited_crafting_storage_range-1.2.0.pkmod",
         "size": 120078,
         "sha256": "6ff0e954e0bfee8946f286a4739fb3cf3a6d4505dd7f482f419afa76c8e18576"
       },
       "source": "https://github.com/cycalo/Pokopia-Editor",
-      "page": "https://github.com/cycalo/Pokopia-Editor/releases/tag/v1.13.1",
+      "page": "https://github.com/cycalo/Pokopia-Editor/releases/tag/v1.14.0",
       "warnings": [
         "native_code",
         "replaces_functions"
