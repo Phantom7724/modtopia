@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated": "2026-12-18T00:42:27Z",
+  "generated": "2026-12-19T08:08:15Z",
   "mods": [
     {
       "repo": "cycalo/Pokopia-Editor",
@@ -1031,8 +1031,7 @@
       "page": "https://github.com/imhlq/pokopia-pace/releases/tag/v1.7.0",
       "warnings": [
         "native_code",
-        "replaces_functions",
-        "new_repo"
+        "replaces_functions"
       ],
       "status": "ok"
     },
